@@ -1,1 +1,2 @@
 Pipeline Gate webhook test
+Test public Pipeline Gate details URL
