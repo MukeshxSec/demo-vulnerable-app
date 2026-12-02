@@ -1,0 +1,2 @@
+# Intentionally old, non-critical package for dependency-scanning demonstrations.
+colorama==0.4.3
